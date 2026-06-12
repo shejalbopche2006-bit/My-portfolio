@@ -1,0 +1,277 @@
+* {
+    margin: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: rgb(13, 11, 15);
+}
+
+.header {
+    background: rgb(31, 39, 15);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.heading {
+    color: rgb(217, 155, 155);
+    font-size: 28px;
+}
+
+.navigation-ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navigation-ul li a {
+    color: white;
+}
+
+.navigation-ul li a:hover {
+    color: blue;
+}
+
+#home {
+    background-color: rgb(23, 78, 100);
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navigation button {
+    background-color: rgb(130, 74, 74);
+    color: white;
+    border-radius: 15%;
+    margin-top: 0%;
+}
+
+.left-div {
+    width: 40%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-div h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: rgb(217, 155, 155);
+}
+
+.left-div h4 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: rgb(194, 177, 177);
+}
+
+.left-div p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.right-div {
+    border:none;
+    height: 70%;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.right-div img {
+    height: 90%;
+    width: 90%;
+    border-radius: 50%;
+}
+
+.social-icons {
+    display: flex;
+    gap: 2rem;
+    margin-top: 8rem;
+    height: 6%;
+}
+
+.social-icons img {
+    background-color: white;
+    border-radius: 50%;
+}
+
+.social-icons img:hover {
+    background-color: red;
+}
+
+#about {
+    background-color: rgb(188, 217, 237);
+    text-align: center;
+    color: rgb(43, 43, 7);
+    border-radius: 90%;
+    height: 70vh;
+}
+
+#about h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    padding-top: 6%;
+    margin: 4%;
+}
+
+#about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 26px;
+    line-height: 1.8;
+}
+
+#contact {
+    background-color: #0f3f6e;
+    color: rgb(191, 188, 188);
+    margin: 3%;
+    padding: 3%;
+}
+
+#contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.contact-form {
+    max-width: 600px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    justify-content: center;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+.contact-form button {
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background-color: #0b7dda;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+}
+
+/*hamburger menu*/
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    /*display:none;*/
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 30px;
+    height: 3px;
+    background: white;
+    transition: 0.3s;
+}
+
+/*Responsive Design*/
+@media(max-width:1000px) {
+    .navigation {
+        justify-content: space-around;
+    }
+
+    .header {
+        justify-content: space-between;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .navigation button {
+        display: none;
+    }
+
+    .navigation-ul {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        background: rgb(31, 39, 15);
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    #menu-toggle:checked~.navigation-ul {
+        display: flex;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        padding: 4rem;
+        gap: 0.1%;
+    }
+
+    .left-div {
+        padding-top: 0.3%;
+    }
+
+    #home .left-div {
+        width: 100%;
+    }
+
+    #home .left-div p {
+        text-align: center;
+        font-size: 25px;
+    }
+
+    #home .right-div {
+        width: 70%;
+    }
+
+    #about {
+        padding: 20%;
+        height: 70%;
+    }
+
+    #about h2 {
+        padding-bottom: 10%;
+    }
+
+    #about p {
+        text-align: justify;
+    }
+}
